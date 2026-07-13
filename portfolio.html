@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Portfolio - Parvaneh Pasandi</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body { font-family: Inter, sans-serif; max-width: 700px; margin: 3rem auto; line-height: 1.55; padding: 0 1rem; color: #1a1a1a; }
+nav a { text-decoration: none; }
+h1 { margin-bottom: 0.2rem; }
+.lede { color: #444; }
+.case { border-top: 1px solid #e2e2e2; padding-top: 1.4rem; margin-top: 1.8rem; }
+.case h2 { margin-bottom: 0.15rem; }
+.summary { color: #444; font-size: 1.02rem; margin-top: 0; }
+.tags { margin: 0.5rem 0 0.9rem; }
+.tag { display: inline-block; font-size: 0.78rem; background: #eef1f6; color: #1F3864;
+       border-radius: 4px; padding: 2px 8px; margin: 0 4px 4px 0; }
+.case p { margin: 0.45rem 0; }
+.label { font-weight: 600; color: #1F3864; }
+.links a { text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="research.html">Research</a> |
+  <a href="portfolio.html">Portfolio</a> |
+  <a href="teaching.html">Teaching</a> |
+  <a href="cv.html">CV</a>
+</nav>
+<hr>
+
+<h1>Research Portfolio</h1>
+<p class="lede">These case studies reframe my research around the questions, methods, and insights most relevant to user and product research. They are academic studies rather than product work, but the craft is the same: understanding how real people behave, designing rigorous studies to test it, and turning the evidence into decisions. Each combines quantitative analysis (R, Stata) with qualitative and behavioural interpretation.</p>
+
+<div class="case">
+<h2>Do people exploit how choices are framed?</h2>
+<p class="summary">The strategic use of the decoy effect in bargaining</p>
+<div class="tags">
+  <span class="tag">Controlled experiment</span>
+  <span class="tag">Choice architecture</span>
+  <span class="tag">Belief elicitation</span>
+  <span class="tag">oTree</span>
+  <span class="tag">R</span>
+</div>
+<p><span class="label">The question.</span> A decoy is an inferior option that, just by being present, shifts which of the real options people prefer. I wanted to know whether people notice this and deliberately introduce decoys to steer an outcome in their favour, and how the type of decoy changes its effect.</p>
+<p><span class="label">What I did.</span> Designed and ran a two-person bargaining experiment in which participants could insert a dominated "decoy" option at a small cost. I varied whether the decoy created an attraction or a compromise effect, varied the payoffs of the real alternatives, and elicited participants' beliefs to separate strategic intent from reaction.</p>
+<p><span class="label">What I found.</span> More than a third of participants chose to add a decoy despite the cost. Compromise-type decoys were used instrumentally, to move the likely agreement toward a preferred option, while attraction-type decoys were often chosen because they were themselves seen as an acceptable fallback.</p>
+<p><span class="label">Why it matters for product.</span> This is choice architecture in action: how the set of options is presented, and how alternatives are laid out beside each other, measurably changes what people pick. It is the mechanism behind defaults, comparison tables, and the ordering of options in an interface.</p>
+</div>
+
+<div class="case">
+<h2>Are goal-based incentives neutral across users?</h2>
+<p class="summary">Threshold proximity, competitiveness, and who a goal actually motivates</p>
+<div class="tags">
+  <span class="tag">Between-subjects experiment</span>
+  <span class="tag">Segmentation</span>
+  <span class="tag">Mediation analysis</span>
+  <span class="tag">R / Stata</span>
+</div>
+<p><span class="label">The question.</span> Products lean heavily on goals, targets, and progress toward a threshold. I asked whether these incentives motivate everyone equally, and how goal difficulty, competitiveness, and gender interact to shape effort and success.</p>
+<p><span class="label">What I did.</span> Ran a controlled experiment where participants completed a baseline task, revealed their willingness to compete through an incentive choice, and were then randomly assigned an easier ("near") or harder ("far") personalised target.</p>
+<p><span class="label">What I found.</span> More attainable goals raised effort and success for everyone. But responses differed by segment: men were more likely to choose competitive incentives and hit targets more often, competitiveness alone did not explain the gap, and traits such as self-confidence played an additional role.</p>
+<p><span class="label">Why it matters for product.</span> Engagement mechanics like streaks, targets, and progress bars are not neutral. They land differently across user segments, which is a direct inclusion and fairness consideration when designing motivational features.</p>
+</div>
+
+<div class="case">
+<h2>Can a ranking cue distort decisions on its own?</h2>
+<p class="summary">The local winner's curse: relative rank vs. real odds</p>
+<div class="tags">
+  <span class="tag">Online experiment</span>
+  <span class="tag">Social proof / ranking</span>
+  <span class="tag">Structural equation modelling</span>
+</div>
+<p><span class="label">The question.</span> Ranking and comparison cues are everywhere in products ("most popular", position badges, leaderboards). I tested whether a relative-ranking signal biases decisions even when the underlying probability of success is held constant.</p>
+<p><span class="label">What I did.</span> In an online experiment, participants were told their card's rank within a random subsample before deciding whether to invest, so local rank varied while the true odds stayed roughly equal across conditions. I used structural equation and mediation analysis to trace the mechanism.</p>
+<p><span class="label">What I found.</span> No effect across the full sample, but clear heterogeneity underneath: where top ranks were distinct, being given the best local rank increased investment among lower-confidence participants, working through a direct effect rather than by changing their beliefs.</p>
+<p><span class="label">Why it matters for product.</span> Comparison and social-proof cues can move a subset of users independent of the underlying facts. Knowing who responds, and why, is what separates a persuasive pattern from a misleading one.</p>
+</div>
+
+<div class="case">
+<h2>Turning behavioural insight into something people use</h2>
+<p class="summary">Designing sustainability nudges in an Agile, multidisciplinary team</p>
+<div class="tags">
+  <span class="tag">Applied behavioural design</span>
+  <span class="tag">Agile / Scrum</span>
+  <span class="tag">Prototyping</span>
+  <span class="tag">Team delivery</span>
+</div>
+<p><span class="label">The context.</span> An Erasmus+ research internship at the Digital Society School in Amsterdam (University of Amsterdam and HvA), with a brief to encourage more sustainable waste-management behaviour among students.</p>
+<p><span class="label">What I did.</span> Researched how students actually behaved around waste, designed behavioural nudges and interactive tools, and delivered the work through five Agile/Scrum sprints, iterating from concept to a live interactive educational website within a multidisciplinary, international team.</p>
+<p><span class="label">Why it matters for product.</span> This is the closest to how a product team works: user-centred, collaborative, and delivery-focused, translating behavioural insight into a real artefact that people interact with, on a sprint cadence.</p>
+</div>
+
+<hr style="margin-top:2.5rem;">
+<p style="color:#666;font-size:0.9rem;">Full papers and abstracts are on the <a href="research.html">Research</a> page. Contact: pasandi.pari@gmail.com</p>
+
+</body></html>
